@@ -1,0 +1,29 @@
+.navbar {
+  background-color: black;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 2rem; 
+  padding: 0.8rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-link {
+  font-size: 1.1rem;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
